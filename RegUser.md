@@ -10,7 +10,7 @@
    - Rate가 숫자로 표시되어 얼마나 주어진 JD에 적합한지를 평가를 숫자로 볼 수 있습니다.
    - Review는 업무의 적합성, 부족한 스킬 등의 코멘트가 달리기 때문에 자신의 이력서를 수정하거나 앞으로 어떤 스킬을 갖추는게 좋은지를 알 수 있습니다. 
    - 또한 Review의 Translate기능이 있어 리뷰를 원하는 나라의 언어로 변환해서 볼 수 있습니다. 
-   <img width="199" alt="icc-review-50" src="https://github.com/LowyShin/icc-pubs/assets/20239203/a57df9e7-3df6-4fd3-8f37-8860299f987c">
+   <img width="397" alt="icc-review" src="https://github.com/LowyShin/icc-pubs/assets/20239203/6c97f598-5f67-474d-9fd4-5ab78b7bb942">
 
 4. Apply
    - 마음에 드는 업무가 있다면 Apply를 누르면 해당 잡을 담당하는 담당자에게서 연락이 올 겁니다. 
