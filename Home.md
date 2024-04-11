@@ -14,9 +14,10 @@
 
 ![job-matching512](https://github.com/LowyShin/icc-pubs/assets/20239203/0599d66f-515a-4d6d-b9d9-3fc96f8db7ec)
 
-## 유저 회원 시작하기
+## 서비스 시작하기
 
-[[RegUser]]
+- [직업을 구하는 사람](RegUser)
+- [[RegCorp]]
 
 ## Bug & Issues
 
