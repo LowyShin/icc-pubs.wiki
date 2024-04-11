@@ -12,5 +12,5 @@
 
 매일 새로운 안건을 분석하여 여러분에게 제안을 해줄 것입니다. 
 
-![job-matching](https://github.com/LowyShin/icc-pubs/assets/20239203/23fd5e46-da81-47bd-b1bc-c771b7b1717c)
+![job-matching512](https://github.com/LowyShin/icc-pubs/assets/20239203/0599d66f-515a-4d6d-b9d9-3fc96f8db7ec)
 
