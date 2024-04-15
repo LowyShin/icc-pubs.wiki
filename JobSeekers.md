@@ -8,9 +8,9 @@ Registration
 
 3. Display of Recommended Jobs/Projects in Results
 
-   - After some time, the system will periodically scan and comment on job opportunities that match your experience, focusing on those most suited to you. The suitability of a job or project is displayed numerically under "Rate," indicating how well your CV matches the given job description (JD). Under "Review," comments about job fit and any skills that may be lacking are provided, helping you understand what skills you might need to develop or adjustments you need to make to your resume. The Review section also features a translation function, allowing you to view comments in the language of your choice. (icc-review)
+   - After some time, the system will periodically scan and comment on job opportunities that match your experience, focusing on those most suited to you. The suitability of a job or project is displayed numerically under "Rate," indicating how well your CV matches the given job description (JD). Under "Review," comments about job fit and any skills that may be lacking are provided, helping you understand what skills you might need to develop or adjustments you need to make to your resume. The Review section also features a translation function, allowing you to view comments in the language of your choice. 
 
-   - If you wish to change the order of the results, you can do so by clicking the upper right corner of the results list. (icc-ss-result-sort)
+   - If you wish to change the order of the results, you can do so by clicking the upper right corner of the results list. 
 
 4. Apply
 
