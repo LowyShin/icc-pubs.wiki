@@ -1,3 +1,8 @@
+# Intelligent Career Connect
+
+- [[Home-jp]]
+- [[Home-ko]]
+
 서비스 사이트 : http://icc.littleworld.net
 
 전세계의 구인 및 프로젝트를 찾아 여러분이 올린 이력서에 가장 매칭이 잘 되는 안건을 위주로 찾아주는 서비스 입니다. 
