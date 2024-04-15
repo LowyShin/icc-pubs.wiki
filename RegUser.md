@@ -11,7 +11,7 @@
    - Review는 업무의 적합성, 부족한 스킬 등의 코멘트가 달리기 때문에 자신의 이력서를 수정하거나 앞으로 어떤 스킬을 갖추는게 좋은지를 알 수 있습니다. 
    - 또한 Review의 Translate기능이 있어 리뷰를 원하는 나라의 언어로 변환해서 볼 수 있습니다. 
      <img width="397" alt="icc-review" src="https://github.com/LowyShin/icc-pubs/assets/20239203/6c97f598-5f67-474d-9fd4-5ab78b7bb942">
-   - 결과 리스트이 오른쪽 위를 보면 순서를 변경할 수 있습니다. 
+   - 결과 리스트의 오른쪽 위를 보면 순서를 변경할 수 있습니다. 
      <img width="721" alt="icc-ss-result-sort" src="https://github.com/LowyShin/icc-pubs/assets/20239203/64342d95-68f4-44bf-9a9d-884b3f8068b5">
 
 4. Apply
