@@ -1,6 +1,6 @@
 # ICC(Intelligence Career Connect)
 
-[[Home-jp]]
-[[Home-ko]]
+- [[Home-jp]]
+- [[Home-ko]]
 
 
